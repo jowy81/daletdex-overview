@@ -37,6 +37,12 @@ Running an exchange requires **clear separation** between trading logic, chain l
 - **Edge / TLS** — Caddy or equivalent reverse proxy patterns documented in the orchestration repo.
 - **Orchestration** — Private Swarm-oriented stack definitions for services, worker replicas, and dependencies between images (repository names and filenames are not listed here).
 
+## Architecture Diagram
+
+Logical layers from clients to chain connectivity (conceptual; not a Swarm or host map).
+
+![Architecture Diagram](./assets/architecture.svg)
+
 ## Tech Stack
 
 Verified at a high level from private repositories:
